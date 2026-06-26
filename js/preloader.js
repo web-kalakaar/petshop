@@ -2,6 +2,12 @@
    PRELOADER
    ═══════════════════════════════════════════════════════════ */
 
+if ("scrollRestoration" in history) {
+  history.scrollRestoration = "manual";
+}
+
+// Immediately jump to top
+window.scrollTo(0, 0);
 const preloader = document.getElementById("preloader");
 const percent = document.getElementById("loaderPercent");
 const progress = document.getElementById("loaderFill");
@@ -50,7 +56,9 @@ const loader = setInterval(() => {
 
 window.addEventListener("load", () => {
   pageLoaded = true;
+  
 });
+
 
 /* ---------------------------------------------------------
    Finish Loader
