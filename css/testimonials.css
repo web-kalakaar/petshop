@@ -1,0 +1,84 @@
+
+
+
+/* ─── testimonial + TESTIMONIALS ──────────────────────────── */
+#testimonials {
+  padding: 100px 5%;
+  background: linear-gradient(160deg, #fff8e1, #fce4ec);
+}
+
+.testimonials-track {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  max-width: 100%;
+  margin: 40px auto;
+
+}
+
+.testimonial-card {
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  aspect-ratio: 1;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffcdd2, #f8bbd0);
+}
+
+.testimonial-emoji {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 4.5rem;
+  transition: transform 0.4s;
+}
+
+.testimonial-card:hover .testimonial-emoji {
+  transform: scale(1.1);
+}
+
+.testimonial-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(255, 107, 129, 0.92) 0%,
+    rgba(255, 107, 129, 0.1) 60%,
+    transparent 100%
+  );
+  opacity: 0;
+  transition: opacity 0.4s;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.testimonial-card:hover .testimonial-overlay {
+  opacity: 1;
+}
+
+.testimonial-overlay h4 {
+  color: #fff;
+  font-family: "Playfair Display", serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.testimonial-overlay p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.testimonial-overlay .stars {
+  color: #ffd700;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}

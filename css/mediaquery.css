@@ -1,0 +1,343 @@
+
+/* ============================
+   RESPONSIVE
+   ============================ */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+    text-align: center;
+  }
+
+  .hero-content {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .hero-visual {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .hero-desc {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-trust-badges {
+    justify-content: center;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .counters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+
+  .lightbox-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox-gallery {
+    border-radius: 28px 28px 0 0;
+  }
+
+  .testimonial-card {
+    flex: 0 0 calc(50% - 12px);
+  }
+  .lightbox-inner{
+    max-height: 50vh;
+    overflow-y: auto;
+  }
+
+  .lightbox-grid{
+    grid-template-columns: 45% 55%;
+    height: auto;
+  }
+
+  .lightbox-gallery{
+    position: relative;
+    height: auto;
+    border-radius: 28px 0 0 28px;
+  }
+
+  .lightbox-content{
+    height: auto;
+    overflow: visible;
+    padding: 2rem;
+  }
+
+  .lb-name{
+    font-size: 1.5rem;
+  }
+}
+@media (max-width: 820px) {
+  /* ---- Switch to mobile nav at tablet width ---- */
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+
+  /* ---- Tighter section paddings ---- */
+  .section-pad {
+    padding: 80px 0;
+  }
+
+  /* ---- Hero stays 1 column from 1024, just refine spacing ---- */
+  .hero-content {
+    max-width: 580px;
+  }
+
+  .hero-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+
+  /* ---- Grids that look cramped at this width ---- */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .counters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+  .about-values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+
+  /* ---- Testimonial cards: 2 per row at tablet ---- */
+  .testimonial-card {
+    flex: 0 0 calc(50% - 12px);
+  }
+
+  /* ---- Lightbox stays side-by-side but tighter ---- */
+  .lightbox-grid {
+    grid-template-columns: 40% 60%;
+  }
+
+  .lightbox-content {
+    padding: 1.5rem;
+  }
+
+  .lb-name {
+    font-size: 1.4rem;
+  }
+
+  .lb-info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* ---- Enquiry / forms ---- */
+  .enquiry-inner {
+    padding: 44px 28px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links,
+  .nav-cta {
+    display: none;
+  }
+  .nav-logo-text{
+    font-size: 1.3rem;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-badge{
+display: none;
+  }
+
+
+  .counters-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .enquiry-inner {
+    padding: 36px 24px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .hero-stats {
+    position: static;
+    flex-direction: row;
+    margin-top: 20px;
+    justify-content: center;
+  }
+  .hero-image-frame{
+    max-width: 90vw;
+    max-height: 50vh;
+  }
+
+  .testimonial-card {
+    flex: 0 0 calc(100% - 0px);
+  }
+
+  .about-images {
+    height: 340px;
+  }
+
+  .about-values {
+    grid-template-columns: 1fr;
+  }
+
+  .lb-info-grid {
+    grid-template-columns: 1fr;
+  }
+   .lightbox-inner{
+    max-height: 95vh;
+    overflow-y: auto; /* whole modal scrolls again */
+  }
+
+  .lightbox-grid{
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .lightbox-gallery{
+    position: relative; /* remove sticky */
+    top: auto;
+
+    height: auto;
+    overflow: visible;
+
+    border-radius: 28px 28px 0 0;
+  }
+
+  .lightbox-content{
+    height: auto;
+    overflow: visible;
+    padding: 1.5rem;
+  }
+
+  .lightbox-main-img{
+    aspect-ratio: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-pad {
+    padding: 64px 0;
+  }
+
+
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-trust-badges {
+    align-items: center;
+  }
+  .lightbox-inner{
+    border-radius: 20px;
+  }
+
+  .lightbox-content{
+    padding: 1.25rem;
+  }
+
+  .lb-name{
+    font-size: 1.35rem;
+  }
+
+  .lb-info-grid{
+    grid-template-columns: 1fr;
+  }
+
+  .lb-actions{
+    flex-direction: column;
+  }
+
+  .lb-actions .btn{
+    width: 100%;
+  }
+
+  .lightbox-thumbnails{
+    padding: 12px;
+    gap: 8px;
+  }
+
+  .lb-thumb{
+    width: 60px;
+    height: 60px;
+  }
+}

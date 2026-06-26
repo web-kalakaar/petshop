@@ -1,0 +1,153 @@
+
+/* ============================
+   HERO SECTION
+   ============================ */
+#hero {
+  min-height: 100vh;
+background: linear-gradient(
+  155deg,
+  var(--cream) 0%,
+  var(--cream) 28%,
+  #f7e7ee 46%,
+  var(--pink) 67%,
+  var(--lavender) 100%
+);
+  display: flex;
+  align-items: center;
+  padding: 88px 0;
+  position: relative;
+  overflow: hidden;
+
+}
+
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  padding: 8px 18px;
+  border-radius: 50px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--lavender-deep);
+  margin-bottom: 24px;
+}
+
+.hero-title {
+  margin-bottom: 20px;
+}
+
+.hero-title .accent {
+  color: var(--lavender-deep);
+  font-style: italic;
+}
+
+.hero-desc {
+  font-size: 1.08rem;
+  color: var(--text);
+  max-width: 480px;
+  line-height: 1.75;
+  margin-bottom: 36px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.hero-trust-badges {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.trust-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(8px);
+  padding: 8px 16px;
+  border-radius: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.trust-badge svg {
+  width: 16px;
+  height: 16px;
+  color: var(--lavender-deep);
+  flex-shrink: 0;
+}
+
+.hero-visual {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-image-frame {
+  position: relative;
+  border-radius: 40px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  background: linear-gradient(135deg, var(--pink), var(--lavender));
+}
+
+.hero-image-frame img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hero-stats {
+  position: absolute;
+  bottom: -20px;
+  left: -24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px);
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  border-radius: 18px;
+  padding: 14px 20px;
+  box-shadow: var(--shadow-md);
+  min-width: 160px;
+}
+
+.stat-card .num {
+  font-family: "Playfair Display", serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark);
+  display: block;
+}
+
+.stat-card .lbl {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  font-weight: 500;
+}

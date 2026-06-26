@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ridhi sidhi - Pet Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/features.css">
+    <link rel="stylesheet" href="css/store.css">
+    <link rel="stylesheet" href="css/whyus.css">
+    <link rel="stylesheet" href="css/counters.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/testimonials.css">
+    <link rel="stylesheet" href="css/faq.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/mediaquery.css">
+
+</head>
+
+<body>
+<!-- ==========================================
+     PRELOADER
+========================================== -->
+<div id="preloader">
+
+    <!-- Background Decorations -->
+    <div class="loader-bg">
+
+        <span class="blob blob1"></span>
+        <span class="blob blob2"></span>
+        <span class="blob blob3"></span>
+        <span class="blob blob4"></span>
+
+        <span class="ring ring1"></span>
+        <span class="ring ring2"></span>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="loader-content">
+
+        <!-- Brand Name -->
+        <div class="loader-title">
+
+            <div class="loader-word">
+
+                <span>R</span>
+                <span>I</span>
+                <span>D</span>
+                <span>H</span>
+                <span>I</span>
+
+            </div>
+
+            <div class="loader-word">
+
+                <span>S</span>
+                <span>I</span>
+                <span>D</span>
+                <span>H</span>
+                <span>I</span>
+
+            </div>
+
+        </div>
+
+        <!-- Subtitle -->
+
+        <div class="loader-subtitle">
+
+            <span>P</span>
+            <span>E</span>
+            <span>T</span>
+
+            <span class="space"></span>
+
+            <span>S</span>
+            <span>H</span>
+            <span>O</span>
+            <span>P</span>
+
+        </div>
+
+        <!-- Loading Percentage -->
+
+        <div class="loader-percentage">
+
+            <span id="loaderPercent">0</span>%
+
+        </div>
+
+        <!-- Progress Bar -->
+
+        <div class="loader-progress">
+
+            <div class="loader-progress-track">
+
+                <div class="loader-progress-fill" id="loaderFill"></div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Text -->
+
+        <p class="loader-text">
+
+            Preparing a perfect experience...
+
+        </p>
+
+    </div>
+
+</div>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav id="navbar">
+        <div class="container">
+            <div class="nav-inner">
+                <a href="#hero" class="nav-logo">
+                    <div class="nav-logo-icon">
+                        <img src="logo.png" alt="">
+                    </div>
+                    <span class="nav-logo-text">Ridhi Sidhi<span> Pet Shop</span></span>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#hero" class="active">Home</a></li>
+                    <li><a href="#categories">Store</a></li>
+                    <li><a href="#why">Why us</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-cta">
+                    <a href="#enquiry" class="btn btn-primary btn-sm">Enquire Now</a>
+                </div>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="#categories" class="mobile-link">Store</a>
+        <a href="#why" class="mobile-link">Why us</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#testimonials" class="mobile-link">Testimonials</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="#faq" class="mobile-link">FAQ</a>
+        <a href="#enquiry" class="mobile-link" style="color:var(--lavender-deep)">Enquire Now</a>
+    </div>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section id="hero">
+
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content" data-reveal>
+                    <div class="hero-eyebrow">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                            <path d="M7 1L8.5 5H13L9.5 7.5L11 11.5L7 9L3 11.5L4.5 7.5L1 5H5.5L7 1Z" fill="currentColor"
+                                opacity="0.8" />
+                        </svg>
+                        Pet Store Since 2014
+                    </div>
+                    <h1 class="display-title hero-title">
+                        Where Every Pet<br>Finds a <span class="accent">Loving</span><br>Forever Home
+                    </h1>
+                    <p class="hero-desc">
+                        Discover healthy, vaccinated pets, premium nutrition, expert-selected accessories, and
+                        everything your companion needs to thrive — all under one roof.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#categories" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg>
+                            Explore Collection
+                        </a>
+                        <a href="#contact" class="btn btn-outline">Contact Store</a>
+                    </div>
+                    <div class="hero-trust-badges">
+                        <div class="trust-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            Vaccinated Pets
+                        </div>
+                        <div class="trust-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            Vet Certified
+                        </div>
+                        <div class="trust-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                            Happy Pets Guarantee
+                        </div>
+                    </div>
+
+                </div>
+                <div class="hero-visual reveal-right">
+                    <div class="hero-image-frame">
+                        <img src="demogallery/demo2.jpg"
+                            alt="Happy golden retriever dog at Ridhi Sidhi Pet Shop pet store">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== COUNTERS SECTION ====== -->
+    <section id="counters" class="section-pad">
+        <div class="container">
+            <div class="text-center reveal" style="margin-bottom:56px;">
+                <span class="eyebrow" style="color:var(--pink);">Our Impact</span>
+                <h2 class="section-title" style="color:white;">Numbers That Tell Our Story</h2>
+            </div>
+            <div class="counters-grid">
+                <div class="counter-card reveal">
+
+                    <span class="num" data-target="5000">0</span>
+                    <span class="lbl">Happy Customers</span>
+                </div>
+                <div class="counter-card reveal">
+
+                    <span class="num" data-target="1500">0</span>
+                    <span class="lbl">Pets Rehomed</span>
+                </div>
+
+                <div class="counter-card reveal">
+
+                    <span class="num" data-target="10">0</span>
+                    <span class="lbl">Years of Experience</span>
+                </div>
+                <div class="counter-card reveal">
+
+                    <span class="num" data-target="98">0</span>
+                    <span class="lbl">Customer Satisfaction (%)</span>
+                </div>
+                <div class="counter-card reveal">
+
+                    <span class="num" data-target="25">0</span>
+                    <span class="lbl">Partner Brands</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CATEGORIES + PRODUCTS SECTION ====== -->
+    <section id="categories" class="section-pad">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Browse Our Store</span>
+                <h2 class="section-title">Find What Your Pet Needs</h2>
+                <p class="section-subtitle">Explore our wide selection of pets, food, and accessories — all available
+                    for enquiry at our store.</p>
+            </div>
+            <div class="cat-tabs">
+                <button class="cat-tab active" data-cat="pets">Pets</button>
+                <button class="cat-tab" data-cat="food">Pet Food</button>
+                <button class="cat-tab" data-cat="accessories">Accessories</button>
+            </div>
+
+            <!-- PETS PANEL -->
+            <div class="cat-panel active" id="panel-pets">
+                <div class="sub-tabs">
+                    <button class="sub-tab active" data-sub="all-pets">All Pets</button>
+                    <button class="sub-tab" data-sub="dogs">Dogs</button>
+                    <button class="sub-tab" data-sub="cats">Cats</button>
+                    <button class="sub-tab" data-sub="birds">Birds</button>
+                    <button class="sub-tab" data-sub="rabbits">Rabbits</button>
+                    <button class="sub-tab" data-sub="fish">Fish</button>
+                    <button class="sub-tab" data-sub="hamsters">Hamsters</button>
+                </div>
+                <div class="products-grid" id="pets-grid"></div>
+            </div>
+
+            <!-- FOOD PANEL -->
+            <div class="cat-panel" id="panel-food">
+                <div class="sub-tabs">
+                    <button class="sub-tab active" data-sub="all-food">All Food</button>
+                    <button class="sub-tab" data-sub="dog-food">Dog Food</button>
+                    <button class="sub-tab" data-sub="cat-food">Cat Food</button>
+                    <button class="sub-tab" data-sub="bird-feed">Bird Feed</button>
+                    <button class="sub-tab" data-sub="fish-food">Fish Food</button>
+                </div>
+                <div class="products-grid" id="food-grid"></div>
+            </div>
+
+            <!-- ACCESSORIES PANEL -->
+            <div class="cat-panel" id="panel-accessories">
+                <div class="sub-tabs">
+                    <button class="sub-tab active" data-sub="all-acc">All</button>
+                    <button class="sub-tab" data-sub="toys">Toys</button>
+                    <button class="sub-tab" data-sub="beds">Beds</button>
+                    <button class="sub-tab" data-sub="bowls">Bowls</button>
+                    <button class="sub-tab" data-sub="grooming">Grooming</button>
+                    <button class="sub-tab" data-sub="cages">Cages</button>
+                    <button class="sub-tab" data-sub="carriers">Carriers</button>
+                </div>
+                <div class="products-grid" id="acc-grid"></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ====== WHY CHOOSE US ====== -->
+    <section id="why" class="section-pad">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Our Commitment</span>
+                <h2 class="section-title">Why Families Choose Ridhi Sidhi Pet Shop</h2>
+                <p class="section-subtitle">From first visit to lifelong companionship — we are with you and your pet
+                    every step of the way.</p>
+            </div>
+            <!-- <div class="why-grid">
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>5,000+ Trusted Customers</h3>
+                    <p>Over a decade of serving families across the region, building lasting relationships built on
+                        trust and genuine care for animals.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>Vaccinated and Healthy</h3>
+                    <p>Every pet is examined by a certified veterinarian, fully vaccinated, and dewormed before being
+                        made available for adoption.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                        </svg>
+                    </div>
+                    <h3>Wide Product Selection</h3>
+                    <p>From premium nutrition to stylish accessories — over 10,000 products carefully sourced from 25+
+                        leading partner brands.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 6v6l4 2" />
+                        </svg>
+                    </div>
+                    <h3>Expert Recommendations</h3>
+                    <p>Our in-house pet specialists guide you through every decision — from choosing the right breed to
+                        setting up the ideal environment.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                    </div>
+                    <h3>Genuine Products Only</h3>
+                    <p>We partner exclusively with verified manufacturers and certified distributors — no counterfeit
+                        products, ever.</p>
+                </div>
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3>Quality Assurance</h3>
+                    <p>Every product in our store passes rigorous quality checks. Your pet's safety and your peace of
+                        mind are our top priorities.</p>
+                </div>
+                <div class="why-card  reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </div>
+                    <h3>Healthy, Happy Pets</h3>
+                    <p>Every pet in our care receives regular veterinary checks, vaccinations, and personalized
+                        nutrition before finding their forever home.</p>
+                </div>
+                <div class="why-card  reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M3 2l1.5 1.5M21 2l-1.5 1.5M12 2v2M4.22 4.22l1.42 1.42M19.78 4.22l-1.42 1.42M2 12h2M20 12h2M12 20v2M4.22 19.78l1.42-1.42M19.78 19.78l-1.42-1.42" />
+                            <circle cx="12" cy="12" r="5" />
+                        </svg>
+                    </div>
+                    <h3>Quality Nutrition</h3>
+                    <p>We stock only premium, veterinarian-approved pet food brands — carefully selected for balanced
+                        nutrition and exceptional taste.</p>
+                </div>
+                <div class="why-card  reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" />
+                            <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                        </svg>
+                    </div>
+                    <h3>Premium Accessories</h3>
+                    <p>From designer beds to durable toys and grooming essentials — our curated accessories enhance the
+                        quality of life for every pet.</p>
+                </div>
+                <div class="why-card  reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Expert Guidance</h3>
+                    <p>Our trained team offers personalized advice on pet selection, care routines, feeding schedules,
+                        and behavioral training.</p>
+                </div>
+                <div class="why-card  reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+                    <h3>Trusted Store</h3>
+                    <p>A decade of trusted service with thousands of happy customers — our reputation is built on
+                        transparency and genuine animal care.</p>
+                </div>
+                <div class="why-card  reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23" />
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
+                    </div>
+                    <h3>Affordable Pricing</h3>
+                    <p>Premium pet care at fair prices. We believe every family deserves access to quality products
+                        without compromising their budget.</p>
+                </div>
+
+            </div> -->
+            <div class="why-grid">
+
+                <!-- Card 1 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                    </div>
+
+                    <h3>Vaccinated &amp; Healthy</h3>
+
+                    <p>Every pet is thoroughly examined and medically cleared before joining its new home.</p>
+
+                    <ul class="why-list">
+                        <li>Fully Vaccinated</li>
+                        <li>Professionally Dewormed</li>
+                        <li>Certified Health Check</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+
+                    <h3>Trusted by 5,000+ Families</h3>
+
+                    <p>For over a decade, we've helped families find healthy pets and quality pet care products.</p>
+
+                    <ul class="why-list">
+                        <li>5,000+ Happy Customers</li>
+                        <li>10+ Years of Experience</li>
+                        <li>Trusted Local Reputation</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <path d="M8 21h8M12 17v4" />
+                        </svg>
+                    </div>
+
+                    <h3>Wide Product Selection</h3>
+
+                    <p>Everything your pet needs—from nutrition to accessories—all carefully selected under one roof.
+                    </p>
+
+                    <ul class="why-list">
+                        <li>10,000+ Products</li>
+                        <li>25+ Premium Brands</li>
+                        <li>New Arrivals Regularly</li>
+                    </ul>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <path d="M12 6v6l4 2" />
+                        </svg>
+                    </div>
+
+                    <h3>Expert Guidance</h3>
+
+                    <p>Receive personalized advice from experienced pet specialists at every stage of your journey.</p>
+
+                    <ul class="why-list">
+                        <li>Breed Recommendations</li>
+                        <li>Care &amp; Feeding Tips</li>
+                        <li>Adoption Support</li>
+                    </ul>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                    </div>
+
+                    <h3>100% Genuine Products</h3>
+
+                    <p>Every product comes directly from trusted manufacturers and authorized distributors.</p>
+
+                    <ul class="why-list">
+                        <li>Authentic Brands</li>
+                        <li>Verified Suppliers</li>
+                        <li>No Counterfeit Products</li>
+                    </ul>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+
+                    <h3>Quality Assured</h3>
+
+                    <p>Every item is carefully inspected to ensure exceptional quality, safety, and durability.</p>
+
+                    <ul class="why-list">
+                        <li>Quality Checked</li>
+                        <li>Pet-Safe Materials</li>
+                        <li>Premium Standards</li>
+                    </ul>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                        </svg>
+                    </div>
+
+                    <h3>Healthy &amp; Happy Pets</h3>
+
+                    <p>Our commitment extends beyond adoption with continued care and wellness support.</p>
+
+                    <ul class="why-list">
+                        <li>Balanced Nutrition</li>
+                        <li>Routine Vet Care</li>
+                        <li>Wellness Focused</li>
+                    </ul>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="why-card reveal">
+                    <div class="why-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="12" y1="1" x2="12" y2="23" />
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                        </svg>
+                    </div>
+
+                    <h3>Fair &amp; Affordable Pricing</h3>
+
+                    <p>Premium pet care products at honest prices, making quality accessible for every family.</p>
+
+                    <ul class="why-list">
+                        <li>Competitive Prices</li>
+                        <li>Great Value</li>
+                        <li>No Hidden Costs</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ====== ABOUT SECTION ====== -->
+    <section id="about" class="section-pad">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images reveal-left">
+                    <div class="about-img-main">
+                        <img src="demogallery/verticaldemo.jpg" alt="Ridhi Sidhi Pet Shop store interior">
+                    </div>
+                    <div class="about-img-secondary">
+                        <img src="demogallery/demo4.jpg" alt="Happy pet at Ridhi Sidhi Pet Shop">
+                    </div>
+                    <div class="about-badge">
+                        <span class="num">10+</span>
+                        <span class="lbl">Years of Care</span>
+                    </div>
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="eyebrow">Our Story</span>
+                    <h2 class="section-title">More Than a Store — A Family for Every Pet</h2>
+                    <p>Ridhi Sidhi Pet Shop was born in 2014 from a simple belief: every pet deserves a healthy, loving
+                        start in
+                        life. What began as a small neighborhood store has grown into the region's most trusted pet
+                        destination, serving thousands of families every year.</p>
+                    <p>Our founder, an animal behaviorist with over 15 years of field experience, built Ridhi Sidhi Pet
+                        Shop on the
+                        principle that pets are not merchandise — they are sentient companions who need as much care and
+                        consideration as the families who adopt them.</p>
+                    <p>Today, our team of 18 dedicated specialists provides comprehensive guidance on pet selection,
+                        nutrition, healthcare, and training — making sure every journey begins with confidence and joy.
+                    </p>
+                    <div class="about-values">
+                        <div class="about-value-item">
+                            <div class="about-value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                                </svg>
+                            </div>
+                            <div class="about-value-text">
+                                <h4>Animal Welfare First</h4>
+                                <p>The health of every pet is our primary responsibility before anything else.</p>
+                            </div>
+                        </div>
+                        <div class="about-value-item">
+                            <div class="about-value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                </svg>
+                            </div>
+                            <div class="about-value-text">
+                                <h4>Transparency Always</h4>
+                                <p>Honest product information, clear pricing, and no hidden conditions.</p>
+                            </div>
+                        </div>
+                        <div class="about-value-item">
+                            <div class="about-value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                                    <line x1="9" y1="9" x2="9.01" y2="9" />
+                                    <line x1="15" y1="9" x2="15.01" y2="9" />
+                                </svg>
+                            </div>
+                            <div class="about-value-text">
+                                <h4>Community Impact</h4>
+                                <p>We donate a percentage of every sale to local animal shelters.</p>
+                            </div>
+                        </div>
+                        <div class="about-value-item">
+                            <div class="about-value-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                                </svg>
+                            </div>
+                            <div class="about-value-text">
+                                <h4>Continuous Improvement</h4>
+                                <p>We regularly train our team and update our product lines to stay ahead.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section id="testimonials" class="section-pad">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Customer Reviews</span>
+                <h2 class="section-title">Families Share Their Experience</h2>
+                <p class="section-subtitle">Real stories from real families who found their perfect pets and products at
+                    Ridhi Sidhi Pet Shop.</p>
+            </div>
+            <div class="testimonials-slider reveal">
+                <div class="testimonials-track" id="testimonialsTrack">
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FAQ SECTION ====== -->
+    <section id="faq" class="section-pad">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Common Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know before your visit or enquiry.</p>
+            </div>
+            <div class="faq-list reveal" id="faqList">
+                <div class="faq-item">
+                    <div class="faq-q"><span>Are the pets at Ridhi Sidhi Pet Shop vaccinated and
+                            health-certified?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>Yes. Every pet in our care is examined by a certified veterinarian, fully vaccinated as per
+                            the recommended schedule, and microchipped before being made available. Health certificates
+                            are provided at the time of adoption. We also offer a 30-day health guarantee for all pets.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>How can I check which pets or products are currently available?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>You can browse our current catalogue on this website. Each listing shows an availability
+                            status. For the most up-to-date information or to reserve a specific animal or product, we
+                            recommend calling our store directly or using the enquiry form on this page. Stock changes
+                            frequently.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>Do you offer home delivery for pet food and accessories?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>Yes, we offer home delivery for pet food, accessories, and most store products within our
+                            service area. Delivery timelines and charges depend on your location. Please contact us
+                            directly or fill the enquiry form to arrange a delivery — our team will confirm availability
+                            and schedule at the earliest.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>Can I get food and nutrition recommendations for my specific pet?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>Absolutely. Our in-store pet nutrition specialists can recommend the right food, portion
+                            sizes, and supplement plan for your pet based on their breed, age, weight, and health
+                            history. You can visit us in person, call our helpline, or enquire through the website for
+                            personalized recommendations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>What are your store's operating hours?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>Ridhi Sidhi Pet Shop is open Monday to Saturday from 9:00 AM to 8:00 PM, and Sunday from
+                            10:00 AM to 6:00
+                            PM. On public holidays, we operate from 11:00 AM to 5:00 PM. We recommend calling ahead for
+                            same-day visits as our specialists may have scheduled appointments.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>How do I enquire about a specific product or pet I saw on this
+                            website?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>Simply click the "Enquire Now" button on any product card to open a pre-filled enquiry form.
+                            Alternatively, use the general enquiry section below or contact us via phone or email. Our
+                            team responds to all enquiries within 24 hours on business days.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-q"><span>Do you offer grooming services at the store?</span>
+                        <div class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg></div>
+                    </div>
+                    <div class="faq-a">
+                        <p>Yes. We have a dedicated in-store grooming studio staffed by professionally trained groomers.
+                            Services include bathing, haircuts, nail trimming, ear cleaning, and full spa packages.
+                            Appointments can be booked by phone or through our enquiry form. Walk-ins are welcome
+                            subject to availability.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== ENQUIRY SECTION ====== -->
+    <section id="enquiry" class="section-pad">
+        <div class="container">
+            <div class="enquiry-inner">
+                <div class="text-center">
+                    <span class="eyebrow">Get In Touch</span>
+                    <h2 class="section-title">Send Us an Enquiry</h2>
+                    <p class="section-subtitle">Have a question about a pet or product? Fill in the form below and our
+                        team will get back to you within 24 hours.</p>
+                </div>
+                <form class="enquiry-form" id="enquiryForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">Full Name</label>
+                            <input type="text" id="fname" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="fphone">Phone Number</label>
+                            <input type="tel" id="fphone" placeholder="+91 XXXXXXXXXX" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="femail">Email Address</label>
+                        <input type="email" id="femail" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fcat">Interested Category</label>
+                            <select id="fcat" required>
+                                <option value="">Select a category</option>
+                                <option>Pets — Dogs</option>
+                                <option>Pets — Cats</option>
+                                <option>Pets — Birds</option>
+                                <option>Pets — Rabbits</option>
+                                <option>Pets — Fish</option>
+                                <option>Pets — Hamsters</option>
+                                <option>Pet Food</option>
+                                <option>Accessories &amp; Toys</option>
+                                <option>Grooming Services</option>
+                                <option>General Enquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="fprod">Product or Pet Name</label>
+                            <input type="text" id="fprod" placeholder="e.g. Golden Retriever puppy">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="fmsg">Message</label>
+                        <textarea id="fmsg" placeholder="Tell us more about what you're looking for..."
+                            required></textarea>
+                    </div>
+                    <div class="form-submit">
+                        <button type="submit" class="btn btn-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                            Send Enquiry
+                        </button>
+                    </div>
+                </form>
+                <div id="formSuccess" style="display:none;text-align:center;padding:32px 0;">
+                    <div
+                        style="width:64px;height:64px;background:linear-gradient(135deg,var(--pink),var(--lavender));border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                    </div>
+                    <h3
+                        style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--dark);margin-bottom:8px;">
+                        Enquiry Sent Successfully!</h3>
+                    <p style="color:var(--text-light);font-size:0.9rem;">Our team will get back to you within 24 hours.
+                        Thank you for reaching out to Ridhi Sidhi Pet Shop.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT SECTION ====== -->
+    <section id="contact" class="section-pad" style="background:var(--beige);">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="eyebrow">Visit Us</span>
+                <h2 class="section-title">Find Ridhi Sidhi Pet Shop</h2>
+                <p class="section-subtitle">Come visit us in store, give us a call, or drop us an email. We are always
+                    happy to help.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card reveal">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+
+                    <div class="address-content">
+
+                        <h4>Our Stores</h4>
+
+                        <div class="location-item">
+                            <h5>📍 Main Branch</h5>
+
+                            <p>
+                                Ridhi Sidhi Pet Shop Pet Boutique<br>
+                                12, Green Park Avenue<br>
+                                Near City Mall, Bharatpur<br>
+                                Rajasthan – 321001
+                            </p>
+
+                            <a href="#">Get Directions →</a>
+                        </div>
+
+                        <div class="location-divider"></div>
+
+                        <div class="location-item">
+                            <h5>📍 Second Branch</h5>
+
+                            <p>
+                                Ridhi Sidhi Pet Shop Pet Boutique<br>
+                                Station Road, Kumher Gate<br>
+                                Bharatpur, Rajasthan – 321001
+                            </p>
+
+                            <a href="#">Get Directions →</a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="contact-card reveal">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.7a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h4>Call Us</h4>
+                        <a href="tel:+911234567890">+91 12345 67890</a>
+                        <a href="tel:+911234567891">+91 12345 67891</a>
+                        <p style="font-size:0.8rem;color:var(--text-light);margin-top:4px;">Mon–Sat: 9 AM – 8 PM</p>
+                    </div>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h4>Email Us</h4>
+                        <a href="mailto:hello@Ridhi Sidhi Pet Shop.in">hello@Ridhi Sidhi Pet Shop.in</a>
+                        <a href="mailto:support@Ridhi Sidhi Pet Shop.in">support@Ridhi Sidhi Pet Shop.in</a>
+                        <p style="font-size:0.8rem;color:var(--text-light);margin-top:4px;">We reply within 24 hours</p>
+                    </div>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h4>Business Hours</h4>
+                        <p>Monday – Saturday: 9:00 AM – 8:00 PM</p>
+                        <p>Sunday: 10:00 AM – 6:00 PM</p>
+                        <p>Public Holidays: 11:00 AM – 5:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-text">Ridhi Sidhi<span> Pet Shop</span></div>
+                    <p>Your trusted neighborhood pet store since 2014. We provide healthy, vaccinated pets and premium
+                        products to loving families across the region.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" />
+                                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#categories">Browse Pets</a></li>
+                        <li><a href="#categories">Pet Food</a></li>
+                        <li><a href="#categories">Accessories</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#enquiry">Enquiry</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#categories">Dogs</a></li>
+                        <li><a href="#categories">Cats</a></li>
+                        <li><a href="#categories">Birds</a></li>
+                        <li><a href="#categories">Rabbits</a></li>
+                        <li><a href="#categories">Fish &amp; Aquariums</a></li>
+                        <li><a href="#categories">Hamsters</a></li>
+                        <li><a href="#categories">Grooming</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Details</h4>
+                    <ul>
+                        <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+                        <li><a href="mailto:hello@Ridhi Sidhi Pet Shop.in">hello@Ridhi Sidhi Pet Shop.in</a></li>
+                        <li><a href="#contact">12, Green Park Avenue, Bharatpur, Rajasthan</a></li>
+                        <li><a href="#contact">Mon–Sat: 9 AM – 8 PM</a></li>
+                        <li><a href="#contact">Sun: 10 AM – 6 PM</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2024 Ridhi Sidhi Pet Shop Pet Store. All rights reserved.</span>
+                <span>Designed with care for animals everywhere.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" aria-label="Scroll to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <!-- ====== LIGHTBOX ====== -->
+    <div id="lightbox">
+        <div class="lightbox-backdrop" id="lbBackdrop"></div>
+        <div class="lightbox-inner" id="lbInner">
+            <button class="lightbox-close" id="lbClose" aria-label="Close">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <line x1="18" y1="6" x2="6" y2="18" />
+                    <line x1="6" y1="6" x2="18" y2="18" />
+                </svg>
+            </button>
+            <div class="lightbox-grid">
+                <div class="lightbox-gallery">
+                    <div class="lightbox-main-img">
+                        <img id="lbMainImg" src="" alt="Product image">
+                    </div>
+                    <button class="lb-nav lb-prev" id="lbImgPrev" aria-label="Previous image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round">
+                            <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                    </button>
+                    <button class="lb-nav lb-next" id="lbImgNext" aria-label="Next image">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </button>
+                    <div class="lightbox-thumbnails" id="lbThumbs"></div>
+                </div>
+                <div class="lightbox-content">
+                    <div class="lb-cat" id="lbCat"></div>
+                    <div class="lb-name" id="lbName"></div>
+                    <div class="lb-info-grid" id="lbInfoGrid"></div>
+                    <div class="lb-section-title">Description</div>
+                    <p class="lb-desc" id="lbDesc"></p>
+                    <div class="lb-section-title">Key Features</div>
+                    <ul class="lb-features" id="lbFeatures"></ul>
+                    <div class="lb-section-title">Care Instructions</div>
+                    <p class="lb-desc" id="lbCare"></p>
+                    <div class="lb-contact-info">
+                        <strong>Contact Store for Pricing &amp; Purchase</strong>
+                        Ridhi Sidhi Pet Shop Pet Boutique — +91 12345 67890 — hello@Ridhi Sidhi Pet Shop.in
+                    </div>
+                    <div class="lb-actions">
+                        <a href="#enquiry" class="btn btn-enquire" id="lbEnquire">Enquire Now</a>
+                        <a href="tel:+911234567890" class="btn btn-outline">Call Store</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/preloader.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/navbar.js"></script>
+    <script src="js/counters.js"></script>
+    <script src="js/faq.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/gallerydata.js"></script>
+
+</body>
+
+</html>
